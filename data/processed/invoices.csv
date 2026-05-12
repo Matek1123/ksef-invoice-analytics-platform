@@ -1,0 +1,2 @@
+invoice_number,issue_date,seller_name,seller_nip,buyer_name,buyer_nip,net_amount,vat_amount,gross_amount,currency,source_file
+FV/001/2026,2026-02-15,ABC Sp. z o.o.,5250000000,XYZ S.A.,7010000000,10000.0,2300.0,12300.0,PLN,sample_invoice.xml

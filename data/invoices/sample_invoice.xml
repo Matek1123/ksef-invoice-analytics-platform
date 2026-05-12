@@ -1,0 +1,16 @@
+<Invoice>
+    <InvoiceNumber>FV/001/2026</InvoiceNumber>
+    <IssueDate>2026-02-15</IssueDate>
+    <Seller>
+        <Name>ABC Sp. z o.o.</Name>
+        <NIP>5250000000</NIP>
+    </Seller>
+    <Buyer>
+        <Name>XYZ S.A.</Name>
+        <NIP>7010000000</NIP>
+    </Buyer>
+    <NetAmount>10000.00</NetAmount>
+    <VatAmount>2300.00</VatAmount>
+    <GrossAmount>12300.00</GrossAmount>
+    <Currency>PLN</Currency>
+</Invoice>
